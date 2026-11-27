@@ -1,0 +1,21 @@
+index.html
+  s_a86571a28ca154::t_ebf460f642954f 42
+src/site.ts
+  s_a86571a28ca154::t_3504f674883c61 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "096571772575f3f4b1869d59a14484f0b17974cc",
+  "prompts": {},
+  "sessions": {
+    "s_a86571a28ca154": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "10883e12-727f-4b5c-b664-1a4269d547d1",
+        "model": "unknown"
+      },
+      "human_author": "grim <75869731+ripgrim@users.noreply.github.com>"
+    }
+  }
+}
