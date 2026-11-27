@@ -1,7 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { links, update } from "./site";
-
-const shell = "mx-auto w-full max-w-[1200px] px-6 lg:px-0";
+import { links } from "./site";
+import { Arrow, ChangeList, darkButton, Footer, Nav, shell } from "./ui";
+import { shortDate, useChangelog } from "./entries";
 
 function usePlayers() {
   const [players, setPlayers] = useState<number | null>(null);
@@ -31,32 +31,6 @@ function PlayIcon() {
     <svg width="14" height="16" viewBox="0 0 18 20" aria-hidden="true">
       <path d="M3 1.8v16.4c0 .8.9 1.3 1.6.9l13-8.2c.6-.4.6-1.4 0-1.8l-13-8.2C3.9.5 3 1 3 1.8Z" fill="currentColor" />
     </svg>
-  );
-}
-
-function Arrow() {
-  return (
-    <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
-      <path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  );
-}
-
-const darkButton =
-  "push inline-flex items-center gap-2 rounded-[14px] bg-raised/90 font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.1),0_0_0_1px_rgba(0,0,0,0.5),0_4px_0_#0a0b0c] active:shadow-[inset_0_1px_0_rgba(255,255,255,0.1),0_0_0_1px_rgba(0,0,0,0.5),0_1px_0_#0a0b0c]";
-
-function Nav() {
-  return (
-    <nav className={`${shell} relative z-10 flex items-center justify-between py-6`}>
-      <a href="/" className="block shrink-0">
-        <img src="/logo.svg" alt="Bonk" width={79} height={38} className="h-8 w-auto sm:h-[38px]" />
-      </a>
-      <div className="flex items-center gap-5 text-sm font-medium text-white/70 sm:gap-8">
-        <a className="transition hover:text-white" href="#updates">Changelog</a>
-        <a className="transition hover:text-white" href="#bugs">Report a bug</a>
-        <a className="transition hover:text-white" href={links.discord} target="_blank" rel="noreferrer">Discord</a>
-      </div>
-    </nav>
   );
 }
 
@@ -121,34 +95,29 @@ function Feature() {
 }
 
 function Updates() {
+  const [latest] = useChangelog();
+  if (!latest) return null;
   return (
     <section id="updates" className={`${shell} flex scroll-mt-8 flex-col items-center gap-10 pb-24 lg:flex-row lg:gap-14 lg:pb-30`}>
       <div className="cut-tr-bl relative aspect-[768/440] w-full shrink-0 overflow-hidden bg-field lg:w-[768px]">
-        <img src="/img/update.webp" alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-[50%_55%]" />
+        <img src={latest.image?.src ?? "/img/update.webp"} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-[50%_55%]" />
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(14,15,17,0)_40%,rgba(14,15,17,0.85)_100%)]" />
         <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6 sm:p-8">
           <div className="flex flex-col gap-1.5">
             <h2 className="text-[22px] leading-7 font-semibold tracking-[-0.02em] sm:text-[28px] sm:leading-[34px]">What's new</h2>
             <p className="text-[15px] leading-[22px] text-white/70">
-              {update.name}, {update.date}
+              {latest.date ? `${latest.title}, ${shortDate(latest.date)}` : latest.title}
             </p>
           </div>
-          <a href={links.discord} target="_blank" rel="noreferrer" className={`${darkButton} h-11 shrink-0 px-[18px] text-[15px] max-sm:hidden`}>
+          <a href="/changelog" className={`${darkButton} h-11 shrink-0 px-[18px] text-[15px] max-sm:hidden`}>
             See every update
             <Arrow />
           </a>
         </div>
       </div>
       <div className="flex w-full flex-col items-start gap-8 lg:w-[376px]">
-        <ul className="flex w-full flex-col gap-[18px]">
-          {update.changes.map((change) => (
-            <li key={change} className="flex items-start gap-3 text-[15px] leading-6 text-white/80">
-              <span className="mt-[9px] size-1.5 shrink-0 rounded-full bg-volt" />
-              {change}
-            </li>
-          ))}
-        </ul>
-        <a href={links.discord} target="_blank" rel="noreferrer" className={`${darkButton} h-11 px-[18px] text-[15px] sm:hidden`}>
+        <ChangeList changes={latest.changes.slice(0, 6)} />
+        <a href="/changelog" className={`${darkButton} h-11 px-[18px] text-[15px] sm:hidden`}>
           See every update
           <Arrow />
         </a>
@@ -215,15 +184,6 @@ function BugReport() {
         </button>
       </form>
     </section>
-  );
-}
-
-function Footer() {
-  return (
-    <footer className={`${shell} flex items-center justify-between pb-12`}>
-      <img src="/logo.svg" alt="Bonk" width={50} height={24} loading="lazy" className="h-6 w-auto" />
-      <span className="text-sm text-white/40">Bonk is a game on Vortex.</span>
-    </footer>
   );
 }
 
