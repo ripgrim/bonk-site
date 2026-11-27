@@ -77,7 +77,7 @@ function Hero({ players }: { players: number | null }) {
             href={links.play}
             target="_blank"
             rel="noreferrer"
-            className="push inline-flex h-[52px] items-center gap-2.5 rounded-[14px] bg-[linear-gradient(180deg,#BC63FF_0%,#A544F7_100%)] pr-[26px] pl-[22px] text-[15px] font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.28),0_0_0_1px_#6D1EA3,0_4px_0_#5A168A,0_14px_30px_-10px_rgba(177,81,255,0.7)] active:shadow-[inset_0_1px_0_rgba(255,255,255,0.28),0_0_0_1px_#6D1EA3,0_1px_0_#5A168A]"
+            className="push inline-flex h-[52px] items-center gap-2.5 rounded-[14px] bg-[linear-gradient(180deg,#BC63FF_0%,#A544F7_100%)] pr-[26px] pl-[22px] text-[15px] font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.28),0_0_0_1px_#6D1EA3,0_4px_0_#5A168A,0_14px_19px_-16px_rgba(177,81,255,0.7)] active:shadow-[inset_0_1px_0_rgba(255,255,255,0.28),0_0_0_1px_#6D1EA3,0_1px_0_#5A168A]"
           >
             <PlayIcon />
             Quick Join
