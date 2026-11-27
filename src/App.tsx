@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useState } from "react";
 import { links } from "./site";
 import { Arrow, ChangeList, darkButton, Footer, Nav, shell } from "./ui";
 import { shortDate, useChangelog } from "./entries";
@@ -126,67 +126,6 @@ function Updates() {
   );
 }
 
-type Status = "idle" | "sending" | "sent" | "error";
-
-function BugReport() {
-  const [message, setMessage] = useState("");
-  const [status, setStatus] = useState<Status>("idle");
-
-  async function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = new FormData(event.currentTarget);
-    if (!message.trim() || status === "sending") return;
-    setStatus("sending");
-    try {
-      const res = await fetch("/api/report", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message, website: form.get("website") }),
-      });
-      if (!res.ok) throw new Error();
-      setMessage("");
-      setStatus("sent");
-    } catch {
-      setStatus("error");
-    }
-  }
-
-  const note =
-    status === "sent"
-      ? "Got it, thanks for the report."
-      : status === "error"
-        ? "That didn't send. Try again or drop it in the Discord."
-        : "Tell us what happened and we'll fix it.";
-
-  return (
-    <section id="bugs" className={`${shell} flex scroll-mt-8 flex-col gap-6 pb-24 lg:flex-row lg:items-center lg:justify-between lg:gap-12`}>
-      <div className="flex flex-col gap-1">
-        <h2 className="text-lg leading-6 font-semibold">Found a bug?</h2>
-        <p className={`text-[15px] leading-[22px] ${status === "error" ? "text-white/80" : "text-white/50"}`} aria-live="polite">
-          {note}
-        </p>
-      </div>
-      <form onSubmit={submit} className="flex w-full gap-2.5 lg:w-auto">
-        <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
-        <input
-          value={message}
-          onChange={(event) => {
-            setMessage(event.target.value);
-            if (status !== "idle" && status !== "sending") setStatus("idle");
-          }}
-          maxLength={1000}
-          placeholder="What happened?"
-          aria-label="What happened?"
-          className="h-12 min-w-0 flex-1 rounded-xl bg-field px-4 text-[15px] text-white shadow-[inset_0_0_0_1px_rgba(255,255,255,0.08)] outline-none placeholder:text-white/35 focus:shadow-[inset_0_0_0_1px_rgba(177,81,255,0.7)] lg:w-[420px] lg:flex-none"
-        />
-        <button type="submit" disabled={status === "sending"} className={`${darkButton} h-12 cursor-pointer px-5 text-[15px] disabled:opacity-60`}>
-          {status === "sending" ? "Sending" : "Send"}
-        </button>
-      </form>
-    </section>
-  );
-}
-
 export default function App() {
   const players = usePlayers();
   return (
@@ -194,7 +133,6 @@ export default function App() {
       <Hero players={players} />
       <Feature />
       <Updates />
-      <BugReport />
       <Footer />
     </main>
   );

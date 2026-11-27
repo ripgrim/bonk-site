@@ -28,7 +28,6 @@ export function Nav() {
         >
           Changelog
         </a>
-        <a className="transition hover:text-white" href="/#bugs">Report a bug</a>
         <a className="transition hover:text-white" href={links.discord} target="_blank" rel="noreferrer">Discord</a>
       </div>
     </nav>
