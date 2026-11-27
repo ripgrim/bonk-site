@@ -1,0 +1,60 @@
+package.json
+  s_126ddcdda98942::t_4c5a4444932330 12
+  s_a86571a28ca154::t_d1cffbe8331a0e 14
+  s_a86571a28ca154::t_5f35ba932bf30d 1-11,13,15-27
+api/report.ts
+  s_126ddcdda98942::t_18e5c2614e0cf7 1-29
+src/index.css
+  s_a86571a28ca154::t_735ca8a93efdfa 1-40
+index.html
+  s_a86571a28ca154::t_36843999095dac 1-29
+public/favicon.svg
+  s_a86571a28ca154::t_06a239629106cf 1
+src/site.ts
+  s_126ddcdda98942::t_bc2a9f83b3a17c 1-16
+vite.config.ts
+  s_a86571a28ca154::t_36843999095dac 5-7
+  s_126ddcdda98942::t_39c20de5bc300d 1-3,9-10
+  s_a86571a28ca154::t_08535e4f1ffa6b 4,8
+src/App.tsx
+  s_a86571a28ca154::t_928bf43557e34f 52,54,74,107,136,142-155
+  s_a86571a28ca154::t_735ca8a93efdfa 1-51,53,55-73,75-106,108-135,137-141,156-241
+src/main.tsx
+  s_126ddcdda98942::t_cee516b6034408 1-10
+public/logo.svg
+  s_126ddcdda98942::t_6a883365716100 1-12
+.gitignore
+  s_126ddcdda98942::t_2b2a589150ada4 1-24
+package-lock.json
+  s_a86571a28ca154::t_738be7f0f0a57f 1-2561
+tsconfig.app.json
+  s_126ddcdda98942::t_0047d6eafa96fc 1-26
+tsconfig.json
+  s_126ddcdda98942::t_a92bd36f6b16e2 1-7
+tsconfig.node.json
+  s_126ddcdda98942::t_b81461da33717b 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5cc8a77190c72ce187e09724208181e06febc76",
+  "prompts": {},
+  "sessions": {
+    "s_126ddcdda98942": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3dc96ee-4f98-406c-bf2b-1bfe825aaee4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "grim <75869731+ripgrim@users.noreply.github.com>"
+    },
+    "s_a86571a28ca154": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "10883e12-727f-4b5c-b664-1a4269d547d1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "grim <75869731+ripgrim@users.noreply.github.com>"
+    }
+  }
+}
