@@ -1,0 +1,19 @@
+README.md
+  s_126ddcdda98942::t_63c6caa3f3b5ca 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0a89f795599167c0bd2794446e6e924ea29c531c",
+  "prompts": {},
+  "sessions": {
+    "s_126ddcdda98942": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3dc96ee-4f98-406c-bf2b-1bfe825aaee4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "grim <75869731+ripgrim@users.noreply.github.com>"
+    }
+  }
+}
