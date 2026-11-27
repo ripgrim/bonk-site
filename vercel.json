@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/og.ts": {
+      "includeFiles": "{api/_fonts/**,public/img/og.jpg,public/logo.svg}"
+    }
+  }
+}
