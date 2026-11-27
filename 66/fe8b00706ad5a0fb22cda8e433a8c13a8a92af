@@ -1,0 +1,23 @@
+api/og.ts
+  s_a86571a28ca154::t_0352907d25d46e 1-99
+api/players.ts
+  s_a86571a28ca154::t_da3e04b403c5b8 1-18
+vercel.json
+  s_a86571a28ca154::t_735ca8a93efdfa 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "66fe8b00706ad5a0fb22cda8e433a8c13a8a92af",
+  "prompts": {},
+  "sessions": {
+    "s_a86571a28ca154": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "10883e12-727f-4b5c-b664-1a4269d547d1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "grim <75869731+ripgrim@users.noreply.github.com>"
+    }
+  }
+}
