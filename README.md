@@ -1,6 +1,6 @@
 # Bonk site
 
-Website for Bonk, a game on Vortex. Live at https://bonk-site-eight.vercel.app
+Website for Bonk, a game on Vortex. Live at https://www.bonkpvp.com
 
 ## Posting an update
 
