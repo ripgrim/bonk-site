@@ -1,0 +1,19 @@
+content/changelog.md
+  s_a86571a28ca154::t_76391b1083be83 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "418b1069b28cf5694aa94ea195d2267e91bf0e22",
+  "prompts": {},
+  "sessions": {
+    "s_a86571a28ca154": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "10883e12-727f-4b5c-b664-1a4269d547d1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "grim <75869731+ripgrim@users.noreply.github.com>"
+    }
+  }
+}
