@@ -1,5 +1,6 @@
 # The duel arena update
 November 28, 2026
+![The mini brawl island in the duel arena with bots fighting on it](img/duel-arena.webp)
 
 - The lobby has a new duel arena west of spawn.
 - A mini copy of the brawl island shows everyone fighting live, swings and effects included.
