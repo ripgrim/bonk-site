@@ -1,5 +1,6 @@
 # The spectate update
 November 28, 2026
+![Watching a bot duel from the floating isles with the E prompt up](img/spectate.webp)
 
 - Press V to spectate. Arrow keys switch players and F flips to a free camera.
 - Walk up to the leaderboard or a floating duel island and press E to watch a live 1v1.
