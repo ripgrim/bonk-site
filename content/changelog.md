@@ -11,6 +11,7 @@ November 28, 2026
 
 # The moving map update
 November 27, 2026
+![The brawl island with its sliding platforms and drifting islands](img/moving-map.webp)
 
 - The brawl island has a new look, built from a community remake by GAMINGGGG.
 - Five platforms slide across the island, each in its own lane.
