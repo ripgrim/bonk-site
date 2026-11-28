@@ -4,7 +4,7 @@ November 28, 2026
 
 - Press V to spectate. Use arrow keys to switch players and use F to flip to the freecam.
 - Walk up to the leaderboard or a floating duel island and press E to spectate the 1v1 live.
-- The duel view shows both names, lives and the clock. Use your arrows keys to hop between matches.
+- The duel view shows both names, lives and the clock. Use your arrow keys to hop between matches.
 - The leaderboard is back (with mouse support)
 - Tips pop up above your name while you're in spawn.
 - The spawn sign now shows your actual keybinds 😭
