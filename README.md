@@ -20,3 +20,7 @@ An optional sentence or two about the update.
 ```
 
 The line under the title is the date. The image line is optional; upload the image into `content/img/` and point at it with `img/name.webp`. Lines starting with `-` are the changes. The homepage's "What's new" always shows the top update.
+
+Every update has its own link, `bonkpvp.com/changelog/` plus the title in lowercase with dashes (`/changelog/the-fair-fights-update`). The Copy link button under each date copies it. Shared in Discord or anywhere else, that link previews as a card with the update's image, title, date and first three changes. `/changelog` on its own previews the newest update.
+
+The preview card can't draw `.webp`, so upload a `.jpg` with the same name next to it (`img/fair-fights.jpg`). Or use a `.jpg` or `.png` in the image line and skip the copy. Without one, the card uses the default Bonk photo.

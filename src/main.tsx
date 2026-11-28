@@ -4,7 +4,7 @@ import "./index.css";
 import App from "./App";
 import Changelog from "./Changelog";
 
-const Page = window.location.pathname.replace(/\/$/, "") === "/changelog" ? Changelog : App;
+const Page = /^\/changelog(\/|$)/.test(window.location.pathname) ? Changelog : App;
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
