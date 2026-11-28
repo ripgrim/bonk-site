@@ -2,13 +2,12 @@
 November 28, 2026
 ![Watching a bot duel from the floating isles with the E prompt up](img/spectate.webp)
 
-- Press V to spectate. Arrow keys switch players and F flips to a free camera.
-- Walk up to the leaderboard or a floating duel island and press E to watch a live 1v1.
-- The duel view shows both names, lives and the clock. Arrows hop between matches.
-- When the duel you're watching ends, you drop back in on your own.
-- The leaderboard is back. Click the tabs, or scroll with the buttons or your mouse wheel.
+- Press V to spectate. Use arrow keys to switch players and use F to flip to the freecam.
+- Walk up to the leaderboard or a floating duel island and press E to spectate the 1v1 live.
+- The duel view shows both names, lives and the clock. Use your arrows keys to hop between matches.
+- The leaderboard is back (with mouse support)
 - Tips pop up above your name while you're in spawn.
-- The spawn sign now shows your actual keybinds.
+- The spawn sign now shows your actual keybinds 😭
 
 # The duel arena update
 November 28, 2026
